@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
 import emailjs from '@emailjs/browser';
-import Waves from './ui/Waves';
+// import Waves from './ui/Waves';
 import RiseOnScroll from './ui/RiseOnScroll';
 
 
@@ -76,7 +76,7 @@ const Contact = () => {
         }
     };
 
-    const handleSubmit = (e) => {
+    const handleSubmit = async (e) => {
         e.preventDefault();
 
         if (!validateForm()) {
@@ -85,8 +85,18 @@ const Contact = () => {
 
         setLoading(true);
 
-        emailjs
-            .send(
+        try {
+            // 1) Forward to server API which forwards to your Apps Script (saves to Google Sheets)
+            const sheetResp = await fetch('/api/submit', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ name: form.name, email: form.email, message: form.message }),
+            });
+            const sheetJson = await sheetResp.json();
+            const sheetSaved = sheetJson && sheetJson.ok;
+
+            // 2) Continue to send email via EmailJS (keep existing behavior)
+            await emailjs.send(
                 'service_7e1fwg7',
                 'template_qnfqr2p',
                 {
@@ -97,29 +107,38 @@ const Contact = () => {
                     message: form.message,
                 },
                 'kqQOE6NdiMFHanr5l'
-            )
-            .then(() => {
-                setLoading(false);
+            );
+
+            setLoading(false);
+
+            if (sheetSaved) {
                 setFeedback({
                     visible: true,
                     success: true,
                     message: "Thanks for your message. I will get back to you as soon as possible.",
                 });
-                setForm({
-                    name: "",
-                    email: "",
-                    message: "",
-                });
-            })
-            .catch((error) => {
-                setLoading(false);
-                console.error("EmailJS Error:", error);
+            } else {
                 setFeedback({
                     visible: true,
-                    success: false,
-                    message: "Something went wrong. Please try again later.",
+                    success: true,
+                    message: "Message sent but failed to save to Google Sheets.",
                 });
+            }
+
+            setForm({
+                name: "",
+                email: "",
+                message: "",
             });
+        } catch (error) {
+            setLoading(false);
+            console.error("Submit Error:", error);
+            setFeedback({
+                visible: true,
+                success: false,
+                message: "Something went wrong. Please try again later.",
+            });
+        }
     };
 
     const closeFeedback = () => {
@@ -130,19 +149,11 @@ const Contact = () => {
         <section id="contact" className="relative w-full lg:min-h-screen">
             {/* Base container that fills the entire viewport */}
             <div className="absolute inset-0 w-full h-full overflow-hidden">
-                <Waves
-                    lineColor="#fff"
-                    backgroundColor="rgba(255, 255, 255, 0.2)"
-                    waveSpeedX={0.03}
-                    waveSpeedY={0.03}
-                    waveAmpX={40}
-                    waveAmpY={20}
-                    friction={0.9}
-                    tension={0.01}
-                    maxCursorMove={120}
-                    xGap={12}
-                    yGap={36}
-                />
+                {/* Large animated gradient blobs */}
+                <div className="absolute -top-32 -left-32 w-[36rem] h-[36rem] rounded-full bg-gradient-to-br from-purple-600 via-pink-500 to-indigo-500 opacity-30 filter blur-3xl transform scale-100 animate-pulse" />
+                <div className="absolute -bottom-28 -right-28 w-[28rem] h-[28rem] rounded-full bg-gradient-to-tr from-cyan-400 via-blue-400 to-indigo-600 opacity-25 filter blur-2xl transform scale-[1.02] animate-bounce" />
+                {/* Soft dark overlay to keep form readable */}
+                <div className="absolute inset-0 bg-black/40 pointer-events-none" />
             </div>
 
             {/* Content overlay */}

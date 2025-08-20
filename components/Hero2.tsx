@@ -210,7 +210,7 @@ export const Hero2 = () => {
               
               <RiseOnScroll delay={0.5}>
                 <p className="text-xl text-[#010D3E] tracking-tight mt-6">
-                  A software Developer with a background in Web Development, Data Science and Artificial Intelligence. I love to code stuff that makes a difference. 
+                  A developer with a background in Web Development, UI/UX Design, and AI. I love building scalable solutions, designing user-friendly experiences, and creating tech that makes an impact.
                 </p>
               </RiseOnScroll>
               

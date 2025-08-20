@@ -175,7 +175,8 @@ const LoadingFallback = () => (
 );
 
 const Home = () => {
-  const [isLoading, setIsLoading] = useState(true);
+  // disable the loading page by default
+  const [isLoading] = useState(false);
   const [isLgScreen, setIsLgScreen] = useState(false);
   const [assetsLoaded, setAssetsLoaded] = useState(false);
 
@@ -184,12 +185,6 @@ const Home = () => {
     preloadAssets();
     setAssetsLoaded(true);
   }, []);
-
-  useEffect(() => {
-    if (!isLoading) {
-      document.body.style.cursor = 'none';
-    }
-  }, [isLoading]);
 
   useEffect(() => {
     const handleResize = () => {
@@ -205,11 +200,11 @@ const Home = () => {
   }
 
   return (
-    <div className={!isLoading ? 'cursor-none' : ''}>
-      {isLgScreen && !isLoading && <CustomCursor />}
-      {isLoading && <Preloader setIsLoading={setIsLoading} />}
-      
-      <main className={`${isLoading ? 'hidden' : 'block'} ${!isLoading ? 'cursor-none' : ''}`}>
+    // no loading wrapper or hidden main — render app immediately
+    <div>
+      {isLgScreen && <CustomCursor />}
+
+      <main>
         <Header />
         <Hero2 />
         

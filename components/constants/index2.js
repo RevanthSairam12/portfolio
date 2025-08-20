@@ -41,18 +41,18 @@ export const StatsData = [
 export const workExperiences = [
   {
     id: 1,
-    icon: '/risidio-logo.jpg',
+    icon: '/daby.png',
     name: 'Dabby',
     pos: 'Manager & Node.js Developer',
-    duration: 'Jan 2024 - Jul 2024',
+    duration: 'Mar 2020 - Feb 2022',
     title: [
       " Worked on managing projects and developing scalable backend solutions using Node.js."
     ],
     animation: 'Talking_0',
   },
-    {
+  {
     id: 2,
-    icon: '/devsinc-logo.jpg',
+    icon: '/figma.png',
     name: 'UI/UX Design (Figma)',
     pos: 'Freelance Designer',
     duration: '2023 – Present',
@@ -63,7 +63,7 @@ export const workExperiences = [
   },
   {
     id: 3,
-    icon: '/society-logo.jpg',
+    icon: '/camp.PNG',
     name: 'CampusNest',
     pos: 'Developer & Coordinator',
     duration: 'Feb 2025 – Present',
@@ -72,9 +72,9 @@ export const workExperiences = [
     ],
     animation: 'MeetingFemale',
   },
-      {
+  {
     id: 4,
-    icon: '/devsinc-logo.jpg',
+    icon: '/ecellverynew.png',
     name: 'Entreprenuership Cell, REC',
     pos: 'Lead Web Tech',
     duration: 'Jun 2025 – Present',
@@ -85,7 +85,7 @@ export const workExperiences = [
   },
   {
     id: 5,
-    icon: '/half_full_studio_logo.jpg',
+    icon: '/freelan.png',
     name: 'Freelancing Projects',
     pos: 'Independent Developer',
     duration: 'Ongoing',

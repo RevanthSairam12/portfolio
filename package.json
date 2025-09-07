@@ -21,6 +21,8 @@
     "@types/three": "^0.163.0",
     "canvas-confetti": "^1.9.3",
     "clsx": "^2.1.0",
+    "firebase": "^12.2.1",
+    "firebase-admin": "^11.11.0",
     "framer-motion": "^11.0.25",
     "googleapis": "^156.0.0",
     "gsap": "^3.12.7",

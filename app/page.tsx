@@ -9,7 +9,7 @@ import CustomCursor from "@/components/ui/CustomCursor";
 
 import ExperienceSection from "./sections/ExperienceSection";
 
-// Load MetallicPaintRender with custom loading strategy
+
 const MetallicPaintRender = dynamic(() => import("@/components/MetallicPaintRender"), {
   ssr: false,
   loading: () => <div className="w-full h-screen bg-black" />,

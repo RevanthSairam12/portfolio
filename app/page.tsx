@@ -6,7 +6,7 @@ import { Loader } from '@react-three/drei';
 import { Hero2 } from "@/components/Hero2";
 import { Header } from "@/components/Header";
 import CustomCursor from "@/components/ui/CustomCursor";
-import RotatingButton2 from "@/components/ui/RotatingButton2";
+
 import ExperienceSection from "./sections/ExperienceSection";
 
 // Load MetallicPaintRender with custom loading strategy
@@ -223,7 +223,7 @@ const Home = () => {
         </Suspense>
 
         <div className="fixed bottom-8 right-8 z-50 hidden md:block">
-          <RotatingButton2 />
+
         </div>
       </main>
     </div>

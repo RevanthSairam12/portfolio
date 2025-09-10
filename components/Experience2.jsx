@@ -20,10 +20,7 @@ const Experience2 = () => {
                 </RiseOnScroll>
 
                 <div className='work-container lg:flex lg:items-start'>
-                    <div className='work-canvas min-h-96 ' style={{ height: "600px" }}>
-                        <div className="w-full h-full bg-gradient-to-br from-gray-900 to-gray-800 rounded-lg">
-                        </div>
-                    </div>
+
 
                     <div className='work-content items-center justify-start flex'>
                         <div className='sm:py-10 py-5 sm:px-5 px-2.5 flex-auto'>

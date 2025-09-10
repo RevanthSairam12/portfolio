@@ -9,29 +9,20 @@ const inter = Inter({ subsets: ["latin"] });
 export const metadata: Metadata = {
   title: "Revanth's Portfolio",
   description: 'Software Engineer & Data Scientist Portfolio',
-  metadataBase: new URL('https://zanjeel-portfolio.netlify.app'),
+  metadataBase: new URL('https://revanthg-portfolio.vercel.app/'),
   openGraph: {
-    title: "Revanth Tariq | Portfolio",
+    title: "Revanth Gudimetla | Portfolio",
     description: "Full Stack Developer & Designer specializing in creating innovative web experiences with modern technologies.",
-    url: "https://zanjeel-portfolio.netlify.app",
-    siteName: "Revanth Tariq Portfolio",
-    images: [
-      {
-        url: "/proj-portfolio1.jpeg",
-        width: 1200,
-        height: 630,
-        alt: "Revanth Tariq Portfolio Preview",
-      },
-    ],
+    url: "https://revanthg-portfolio.vercel.app/",
+    siteName: "Revanth Gudimetla Portfolio",
     locale: "en_US",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Revanth Tariq | Portfolio",
+    title: "Revanth Gudimetla | Portfolio",
     description: "Software Developer specializing in creating innovative web experiences with modern technologies.",
-    creator: "@zanjeeltariq",
-    images: ["/proj-portfolio1.jpeg"],
+    creator: "@revanth_1289",
   },
   icons: {
     icon: '/revanth.png',

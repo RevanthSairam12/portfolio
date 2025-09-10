@@ -44,7 +44,7 @@ const Contact = () => {
                             <MagicButton
                                 title="Connect on LinkedIn"
                                 position="right"
-                                handleClick={() => window.open("https://www.linkedin.com/in/revanth-gudimetla-9a2567280/", "_blank")}
+                                handleClick={() => window.open("www.linkedin.com/in/revanth-gudimetla-9a2565280", "_blank")}
                             />
                         </div>
                     </RiseOnScroll>

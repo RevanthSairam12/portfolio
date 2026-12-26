@@ -39,7 +39,7 @@ const Experience2 = () => {
                                                         {icon ? (
                                                             <img src={icon} alt={`${name} logo`} className='w-full h-full object-contain rounded-2xl' />
                                                         ) : (
-                                                            <div className='w-full h-full rounded-2xl bg-purple/15 border border-purple/40 flex items-center justify-center text-purple font-bold text-xl'>
+                                                            <div className='w-full h-full rounded-2xl bg-black-300 border border-white/10 flex items-center justify-center text-white-800 font-bold text-lg'>
                                                                 {badgeText || name.charAt(0)}
                                                             </div>
                                                         )}
@@ -63,24 +63,13 @@ const Experience2 = () => {
                                                 </RiseOnScroll>
 
                                                 <RiseOnScroll delay={0.6 + (index * 0.1)}>
-                                                    {title.length > 1 ? (
-                                                        <ul className='space-y-2 text-white-200 group-hover:text-white transition ease-in-out duration-500'>
-                                                            {title.map((line, i) => (
-                                                                <li key={i} className='flex items-start gap-2.5 text-sm leading-relaxed'>
-                                                                    <span className='mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-purple' />
-                                                                    <span>{line}</span>
-                                                                </li>
-                                                            ))}
-                                                        </ul>
-                                                    ) : (
-                                                        <div className='space-y-2 group-hover:text-white transition ease-in-out duration-500'>
-                                                            {title.map((line, i) => (
-                                                                <p key={i} className='text-sm'>
-                                                                    {line}
-                                                                </p>
-                                                            ))}
-                                                        </div>
-                                                    )}
+                                                    <div className='space-y-2 group-hover:text-white transition ease-in-out duration-500'>
+                                                        {title.map((line, i) => (
+                                                            <p key={i} className='text-sm'>
+                                                                {line}
+                                                            </p>
+                                                        ))}
+                                                    </div>
                                                 </RiseOnScroll>
                                             </div>
                                         </div>

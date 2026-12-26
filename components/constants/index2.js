@@ -84,17 +84,28 @@ export const workExperiences = [
   },
   {
     id: 4,
-    icon: '/daby.png',
-    name: 'Dabby',
-    pos: 'Manager & Node.js Developer',
-    duration: 'Mar 2020 - Feb 2022',
+    icon: '/ecellverynew.png',
+    name: 'Entreprenuership Cell, REC',
+    pos: 'Lead Web Tech',
+    duration: 'Jun 2025 – Sept 2026',
     title: [
-      " Worked on managing projects and developing scalable backend solutions using Node.js."
+      "Led web technology initiatives by providing creative design and development services for startups and individuals, focusing on usability, aesthetics, and brand identity, and also developed the official E-Cell website."
     ],
-    animation: 'Talking_0',
+    animation: 'Typing1',
   },
   {
     id: 5,
+    icon: '/camp.PNG',
+    name: 'CampusNest',
+    pos: 'Developer & Coordinator',
+    duration: 'Feb 2025 – Sept 2026',
+    title: [
+      "Contributed to building campus-focused solutions and coordinating student–tech initiatives."
+    ],
+    animation: 'MeetingFemale',
+  },
+  {
+    id: 6,
     icon: '/figma.png',
     name: 'UI/UX Design (Figma)',
     pos: 'Freelance Designer',
@@ -105,35 +116,24 @@ export const workExperiences = [
     animation: 'Typing1',
   },
   {
-    id: 6,
-    icon: '/camp.PNG',
-    name: 'CampusNest',
-    pos: 'Developer & Coordinator',
-    duration: 'Feb 2025 – Present',
-    title: [
-      "Contributed to building campus-focused solutions and coordinating student–tech initiatives."
-    ],
-    animation: 'MeetingFemale',
-  },
-  {
     id: 7,
-    icon: '/ecellverynew.png',
-    name: 'Entreprenuership Cell, REC',
-    pos: 'Lead Web Tech',
-    duration: 'Jun 2025 – Present',
-    title: [
-      "Led web technology initiatives by providing creative design and development services for startups and individuals, focusing on usability, aesthetics, and brand identity, and also developed the official E-Cell website."
-    ],
-    animation: 'Typing1',
-  },
-  {
-    id: 8,
     icon: '/freelan.png',
     name: 'Freelancing Projects',
     pos: 'Independent Developer',
     duration: 'Ongoing',
     title: [
       " Delivered multiple client projects in web development, UI design, and deployment."
+    ],
+    animation: 'Talking_0',
+  },
+  {
+    id: 8,
+    icon: '/daby.png',
+    name: 'Dabby',
+    pos: 'Manager & Node.js Developer',
+    duration: 'Mar 2020 - Feb 2022',
+    title: [
+      " Worked on managing projects and developing scalable backend solutions using Node.js."
     ],
     animation: 'Talking_0',
   },

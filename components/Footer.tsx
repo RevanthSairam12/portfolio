@@ -12,7 +12,7 @@ const Footer = () => {
       
       <div className="flex justify-center items-center">
         <p className="text-sm md:text-base font-light text-white/80">
-          Copyright © 2025 Revanth
+          Copyright © 2026 Revanth
         </p>
       </div>
     </footer>

@@ -26,7 +26,7 @@ const Experience2 = () => {
                         <div className='sm:py-10 py-5 sm:px-5 px-2.5 flex-auto'>
                             <div className=''>
                                 {workExperiences.map
-                                    (({ id, icon, name, pos, duration, title, animation }, index) =>
+                                    (({ id, icon, iconBg, badgeText, name, pos, duration, title, animation }, index) =>
                                     (
                                         <div key={id} className='work-content_container group'
                                             onClick={() => setAnimationName(animation)}
@@ -35,8 +35,14 @@ const Experience2 = () => {
                                         >
                                             <div className='flex flex-col h-full justify-start items-center py-2'>
                                                 <RiseOnScroll delay={0.3 + (index * 0.1)}>
-                                                    <div className='work-content_logo'>
-                                                        <img src={icon} alt="logo" className='rounded-2xl' />
+                                                    <div className={`work-content_logo ${iconBg || ''}`}>
+                                                        {icon ? (
+                                                            <img src={icon} alt={`${name} logo`} className='w-full h-full object-contain rounded-2xl' />
+                                                        ) : (
+                                                            <div className='w-full h-full rounded-2xl bg-purple/15 border border-purple/40 flex items-center justify-center text-purple font-bold text-xl'>
+                                                                {badgeText || name.charAt(0)}
+                                                            </div>
+                                                        )}
                                                     </div>
                                                 </RiseOnScroll>
                                                 <div className='work-content_bar' />
@@ -57,13 +63,24 @@ const Experience2 = () => {
                                                 </RiseOnScroll>
 
                                                 <RiseOnScroll delay={0.6 + (index * 0.1)}>
-                                                    <div className='space-y-2 group-hover:text-white transition ease-in-out duration-500'>
-                                                        {title.map((line, i) => (
-                                                            <p key={i} className='text-sm'>
-                                                                {line}
-                                                            </p>
-                                                        ))}
-                                                    </div>
+                                                    {title.length > 1 ? (
+                                                        <ul className='space-y-2 text-white-200 group-hover:text-white transition ease-in-out duration-500'>
+                                                            {title.map((line, i) => (
+                                                                <li key={i} className='flex items-start gap-2.5 text-sm leading-relaxed'>
+                                                                    <span className='mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-purple' />
+                                                                    <span>{line}</span>
+                                                                </li>
+                                                            ))}
+                                                        </ul>
+                                                    ) : (
+                                                        <div className='space-y-2 group-hover:text-white transition ease-in-out duration-500'>
+                                                            {title.map((line, i) => (
+                                                                <p key={i} className='text-sm'>
+                                                                    {line}
+                                                                </p>
+                                                            ))}
+                                                        </div>
+                                                    )}
                                                 </RiseOnScroll>
                                             </div>
                                         </div>

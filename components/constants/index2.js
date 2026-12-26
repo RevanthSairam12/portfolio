@@ -41,6 +41,49 @@ export const StatsData = [
 export const workExperiences = [
   {
     id: 1,
+    icon: '/gadzio-logo.png',
+    iconBg: 'bg-white',
+    name: 'Gadzio',
+    pos: 'Founder & Full Stack Developer',
+    duration: 'November 2026 – Present',
+    title: [
+      'Founded a student-run e-commerce startup focused on genuine accessories, fair pricing and reliable warranty support.',
+      'Developed a scalable Next.js storefront with PayU payment integration.',
+      'Load-tested the checkout infrastructure to support 150+ simultaneous checkouts.',
+      'Leveraged AI-assisted development throughout the product lifecycle.',
+    ],
+    animation: 'Typing1',
+  },
+  {
+    id: 2,
+    icon: null,
+    badgeText: 'O',
+    name: 'Offizzy',
+    pos: 'Full Stack Engineer',
+    duration: 'March 2026 – Present',
+    title: [
+      'Developing an upcoming job discovery and application platform.',
+      'Building scalable frontend and backend features using modern web technologies.',
+      'Contributing to product architecture, database design and user experience.',
+    ],
+    animation: 'Talking_0',
+  },
+  {
+    id: 3,
+    icon: '/clstr-logo.png',
+    name: 'Clstr.in',
+    pos: 'Lead Web Developer',
+    duration: 'January 2026 – Present',
+    title: [
+      'Developed core features for a verified campus networking platform.',
+      'Improved application scalability, functionality and UI/UX.',
+      'Supported a growing community of 600 registered users and 40–60 active users.',
+      'Contributed to a Top 10 Vizag Cluster project at the CIC I3 Conclave, Andhra University.',
+    ],
+    animation: 'MeetingFemale',
+  },
+  {
+    id: 4,
     icon: '/daby.png',
     name: 'Dabby',
     pos: 'Manager & Node.js Developer',
@@ -51,7 +94,7 @@ export const workExperiences = [
     animation: 'Talking_0',
   },
   {
-    id: 2,
+    id: 5,
     icon: '/figma.png',
     name: 'UI/UX Design (Figma)',
     pos: 'Freelance Designer',
@@ -62,7 +105,7 @@ export const workExperiences = [
     animation: 'Typing1',
   },
   {
-    id: 3,
+    id: 6,
     icon: '/camp.PNG',
     name: 'CampusNest',
     pos: 'Developer & Coordinator',
@@ -73,7 +116,7 @@ export const workExperiences = [
     animation: 'MeetingFemale',
   },
   {
-    id: 4,
+    id: 7,
     icon: '/ecellverynew.png',
     name: 'Entreprenuership Cell, REC',
     pos: 'Lead Web Tech',
@@ -84,7 +127,7 @@ export const workExperiences = [
     animation: 'Typing1',
   },
   {
-    id: 5,
+    id: 8,
     icon: '/freelan.png',
     name: 'Freelancing Projects',
     pos: 'Independent Developer',
@@ -94,6 +137,4 @@ export const workExperiences = [
     ],
     animation: 'Talking_0',
   },
-
-
 ];

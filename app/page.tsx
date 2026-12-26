@@ -32,6 +32,10 @@ const ContentSection = dynamic(() =>
   loading: () => <div className="w-full h-96 bg-white" />
 });
 
+const AIDevelopment = dynamic(() => import("@/components/AIDevelopment"), {
+  loading: () => <div className="w-full h-96 bg-black-100" />
+});
+
 const Contact = dynamic(() => import("@/components/Contact"), {
   loading: () => <div className="w-full h-96 bg-black" />,
   ssr: false
@@ -212,6 +216,10 @@ const Home = () => {
 
         <Suspense fallback={<LoadingFallback />}>
           <ContentSection />
+        </Suspense>
+
+        <Suspense fallback={<div className="w-full h-96 bg-black-100" />}>
+          <AIDevelopment />
         </Suspense>
 
         <Suspense fallback={<LoadingFallback />}>

@@ -9,7 +9,7 @@ interface Project {
   period?: string;
   description: string;
   highlights?: string[];
-  link: string;
+  link?: string;
   technologies: {
     name: string;
     icon?: string;
@@ -69,7 +69,6 @@ const projects: Project[] = [
   {
     title: "CampusNest",
     description: "A student-centric platform developed using HTML, CSS, JavaScript, and Python to connect peers, resources, and campus events with a simple yet functional design.",
-    link: "https://campusnest.xyz/home", // updated per request
     technologies: [
       { name: "HTML", icon: "/html5-logo.svg" },
       { name: "CSS", icon: "/css3-logo.svg" },
@@ -139,14 +138,25 @@ function Projects() {
                   {/* Image */}
                   <div className={`px-4 sm:px-6 md:px-6 pt-6 sm:pt-8 md:pt-6 overflow-hidden ${index % 2 === 1 ? 'md:order-2' : ''}`}>
                     <div className="relative w-full h-56 sm:h-72 md:h-full md:min-h-[280px] rounded-3xl bg-gray-100 overflow-hidden">
-                      <a href={project.link} target="_blank" rel="noopener noreferrer" className="absolute inset-0">
-                        <Image 
-                          src={project.projimg} 
-                          alt={project.title}
-                          fill
-                          className="object-cover rounded-3xl transition-all duration-700 hover:scale-110"
-                        />
-                      </a>
+                      {project.link ? (
+                        <a href={project.link} target="_blank" rel="noopener noreferrer" className="absolute inset-0">
+                          <Image 
+                            src={project.projimg} 
+                            alt={project.title}
+                            fill
+                            className="object-cover rounded-3xl transition-all duration-700 hover:scale-110"
+                          />
+                        </a>
+                      ) : (
+                        <div className="absolute inset-0">
+                          <Image 
+                            src={project.projimg} 
+                            alt={project.title}
+                            fill
+                            className="object-cover rounded-3xl transition-all duration-700 hover:scale-110"
+                          />
+                        </div>
+                      )}
                     </div>
                   </div>
 
@@ -211,17 +221,19 @@ function Projects() {
                     )}
 
                     {/* Project Link */}
-                    <div className="flex md:justify-start justify-center pt-2">
-                      <a
-                        href={project.link}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="border-2 border-white inline-flex items-center gap-2 px-6 py-3 bg-violet-600 font-semibold text-white rounded-3xl hover:bg-white hover:text-violet-600 hover:border-violet-600 transition-colors"
-                      >
-                        Visit Website
-                        <ExternalLink className="w-4 h-4 font-bold" />
-                      </a>
-                    </div>
+                    {project.link && (
+                      <div className="flex md:justify-start justify-center pt-2">
+                        <a
+                          href={project.link}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="border-2 border-white inline-flex items-center gap-2 px-6 py-3 bg-violet-600 font-semibold text-white rounded-3xl hover:bg-white hover:text-violet-600 hover:border-violet-600 transition-colors"
+                        >
+                          Visit Website
+                          <ExternalLink className="w-4 h-4 font-bold" />
+                        </a>
+                      </div>
+                    )}
                   </div>
                 </div>
               </div>

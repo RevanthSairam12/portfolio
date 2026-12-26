@@ -80,7 +80,7 @@ const projects: Project[] = [
   {
     title: "Entrepreneurship Cell Website",
     description: "Developed the official E-Cell website for REC using Next.js, SQL, and TailwindCSS to showcase initiatives, events, and resources for student entrepreneurs.",
-    link: "https://ecellrec.app", // replaced per request
+    link: "https://ecell-rec.vercel.app/",
     technologies: [
       { name: "Next.js", icon: "/nextjs-icon.svg" },
       { name: "SQL", icon: "/mysql.svg" },
